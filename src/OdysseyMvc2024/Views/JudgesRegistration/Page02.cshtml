@@ -275,6 +275,18 @@
         @Html.LabelFor(x => x.ProblemChoice3)
         @Html.DropDownListFor(x => x.ProblemChoice3, Model.ProblemChoices)
     </p>
+    <p>
+        <img alt="Required" src="@Url.Content("~/images/bullet.gif")" width="15" />&nbsp;
+        Please choose your scorechecker preference for one of the Long-Term problems:
+        <br />
+        @Html.RadioButtonFor(x => x.WillingToBeScorechecker, "I only want to be a score checker (preference honored when possible).")
+        I only want to be a score checker (preference honored when possible).<br />
+        @Html.RadioButtonFor(x => x.WillingToBeScorechecker, "I am willing to be a score checker.")
+        I am willing to be a score checker.<br />
+        @Html.RadioButtonFor(x => x.WillingToBeScorechecker, "I am not willing to be a score checker.")
+        I am not willing to be a score checker.
+        @Html.ValidationMessageFor(x => x.WillingToBeScorechecker)
+    </p>
     <hr />
     <p>
         <img alt="Required" src="@Url.Content("~/images/bullet.gif")" width="15" />&nbsp;
@@ -308,13 +320,6 @@
             @Html.CheckBoxFor(x => x.PreviouslyWeighInJudge, false)
             @Html.LabelFor(x => x.PreviouslyWeighInJudge)
         </span>
-    </p>
-    <p>
-        <img alt="Required" src="@Url.Content("~/images/bullet.gif")" width="15" />&nbsp;
-        Are you interested in serving as Scorechecker for one of the Long-Term problems? &nbsp;
-        @Html.RadioButtonFor(x => x.WillingToBeScorechecker, "Yes") Yes
-        @Html.RadioButtonFor(x => x.WillingToBeScorechecker, "No") No
-        @Html.ValidationMessageFor(x => x.WillingToBeScorechecker)
     </p>
     <hr />
     <p>

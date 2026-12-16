@@ -17,7 +17,7 @@ namespace OdysseyMvc2024.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "8.0.8")
+                .HasAnnotation("ProductVersion", "10.0.16")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -191,7 +191,8 @@ namespace OdysseyMvc2024.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<bool?>("AttendedJT_")
-                        .HasColumnType("bit");
+                        .HasColumnType("bit")
+                        .HasColumnName("AttendedJT?");
 
                     b.Property<string>("COI")
                         .HasColumnType("nvarchar(max)");
@@ -215,7 +216,8 @@ namespace OdysseyMvc2024.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<bool?>("InformationMailed_")
-                        .HasColumnType("bit");
+                        .HasColumnType("bit")
+                        .HasColumnName("InformationMailed?");
 
                     b.Property<string>("LastName")
                         .HasColumnType("nvarchar(max)");
@@ -278,7 +280,8 @@ namespace OdysseyMvc2024.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("WillingToBeScorechecker")
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
 
                     b.Property<string>("YearsOfLongTermJudgingExperience")
                         .HasColumnType("nvarchar(max)");
@@ -291,7 +294,7 @@ namespace OdysseyMvc2024.Migrations
 
                     b.HasKey("JudgeID");
 
-                    b.ToTable("Judge", (string)null);
+                    b.ToTable("Judges", (string)null);
                 });
 
             modelBuilder.Entity("OdysseyMvc2024.Models.Problem", b =>

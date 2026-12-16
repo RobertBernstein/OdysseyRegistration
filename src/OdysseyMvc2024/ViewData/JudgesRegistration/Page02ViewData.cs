@@ -284,7 +284,8 @@ namespace OdysseyMvc2024.ViewData.JudgesRegistration
         [Required(ErrorMessage = "You must choose whether or not you want CEU credit.")]
         public string? WantsCeuCredit { get; set; }
 
-        [Required(ErrorMessage = "You must choose whether or not you are willing to be a scorechecker.")]
+        [Required(ErrorMessage = "You must choose your scorechecker preference.")]
+        [StringLength(100)]
         public string? WillingToBeScorechecker { get; set; }
 
         /// <summary>

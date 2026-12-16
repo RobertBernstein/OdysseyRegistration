@@ -85,6 +85,7 @@ namespace OdysseyMvc2024.Models
             {
                 entity.HasKey(j => j.JudgeID);
                 entity.Property(j => j.JudgeID).ValueGeneratedOnAdd();
+                entity.Property(j => j.WillingToBeScorechecker).HasMaxLength(100);
 
                 // Legacy DB had '?' in column names; map underscore-suffixed properties to those columns
                 entity.Property(j => j.InformationMailed_).HasColumnName("InformationMailed?");

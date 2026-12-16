@@ -25,7 +25,7 @@
 	[InformationMailed?] [bit] NULL,
 	[AttendedJT?] [bit] NULL,
 	[Active] [bit] NULL,
-	[WillingToBeScorechecker] [nvarchar](3) NULL,
+	[WillingToBeScorechecker] [nvarchar](100) NULL,
 	[TshirtSize] [nvarchar](50) NULL,
 	[WantsCEUCredit] [nvarchar](3) NULL,
 	[YearsOfLongTermJudgingExperience] [nvarchar](50) NULL,

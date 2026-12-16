@@ -651,7 +651,8 @@ public class BaseViewData
 - Contact: EveningPhone, DaytimePhone, MobilePhone (regex-validated), EmailAddress, EmailConfirmation
 - Preferences: ProblemChoice1/2/3, ProblemConflict1/2/3
 - Experience: YearsOfLongTermJudgingExperience, YearsOfSpontaneousJudgingExperience (0-100)
-- Checkboxes: HasChildrenCompeting, WantsCeuCredit, WillingToBeScorechecker
+- Required radio choices: HasChildrenCompeting, WantsCeuCredit, WillingToBeScorechecker
+- `WillingToBeScorechecker` is stored verbatim from one of three choices: only wants to be score checker, willing to be score checker, or not willing to be score checker; the EF property and SQL column allow 100 characters
 - Previous positions: PreviouslyHeadJudge, PreviouslyProblemJudge, PreviouslyScorechecker, PreviouslyStagingJudge, PreviouslyStyleJudge, PreviouslyTimekeeper, PreviouslyWeighInJudge
 - Dropdowns: TshirtSizes, ProblemChoices (both `[BindNever]` to prevent over-posting)
 - `ProblemConflictList1/2/3` — derived from ProblemChoices with "No Preference" replaced by "I Don't Know"

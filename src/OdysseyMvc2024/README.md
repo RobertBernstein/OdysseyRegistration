@@ -11,6 +11,13 @@ This system provides multi-page registration workflows for:
 - **Tournament Registration**: Teams, coaches, and school information (10-page workflow)
 - **Judges Registration**: Judge volunteer information (3-page workflow)
 
+In Judges Registration Page02, scorechecker preference is captured as a required three-way choice and persisted to the `Judge.WillingToBeScorechecker` field:
+- `I only want to be a score checker (preference honored when possible).`
+- `I am willing to be a score checker.`
+- `I am not willing to be a score checker.`
+
+The corresponding `Judges.WillingToBeScorechecker` database column is `nvarchar(100)`, with matching EF Core and model-validation constraints.
+
 The system supports multiple regions (NoVA North and NoVA South) with site-specific branding and configuration.
 
 ## Project Structure
