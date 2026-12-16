@@ -106,7 +106,7 @@ namespace OdysseyMvc2024.Migrations
         private static void CreateJudgeTable(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.CreateTable(
-                            name: "Judge",
+                            name: "Judges",
                             columns: table => new
                             {
                                 JudgeID = table.Column<int>(type: "int", nullable: false)
@@ -133,10 +133,10 @@ namespace OdysseyMvc2024.Migrations
                                 ProblemCOI2 = table.Column<string>(type: "nvarchar(max)", nullable: true),
                                 ProblemCOI3 = table.Column<string>(type: "nvarchar(max)", nullable: true),
                                 ProblemAssigned = table.Column<string>(type: "nvarchar(max)", nullable: true),
-                                InformationMailed_ = table.Column<bool>(type: "bit", nullable: true),
-                                AttendedJT_ = table.Column<bool>(type: "bit", nullable: true),
+                                InformationMailed_ = table.Column<bool>(name: "InformationMailed?", type: "bit", nullable: true),
+                                AttendedJT_ = table.Column<bool>(name: "AttendedJT?", type: "bit", nullable: true),
                                 Active = table.Column<bool>(type: "bit", nullable: true),
-                                WillingToBeScorechecker = table.Column<string>(type: "nvarchar(max)", nullable: true),
+                                WillingToBeScorechecker = table.Column<string>(type: "nvarchar(3)", maxLength: 3, nullable: true),
                                 TshirtSize = table.Column<string>(type: "nvarchar(max)", nullable: true),
                                 WantsCEUCredit = table.Column<string>(type: "nvarchar(max)", nullable: true),
                                 YearsOfLongTermJudgingExperience = table.Column<string>(type: "nvarchar(max)", nullable: true),
@@ -148,7 +148,7 @@ namespace OdysseyMvc2024.Migrations
                                 TimeRegistrationStarted = table.Column<DateTime>(type: "datetime2", nullable: true),
                                 UserAgent = table.Column<string>(type: "nvarchar(max)", nullable: true)
                             },
-                            constraints: table => table.PrimaryKey("PK_Judge", x => x.JudgeID));
+                            constraints: table => table.PrimaryKey("PK_Judges", x => x.JudgeID));
         }
 
         private static void CreateProblemTable(MigrationBuilder migrationBuilder)
@@ -303,7 +303,7 @@ namespace OdysseyMvc2024.Migrations
                 name: "Events");
 
             migrationBuilder.DropTable(
-                name: "Judge");
+                name: "Judges");
 
             migrationBuilder.DropTable(
                 name: "Problem");
