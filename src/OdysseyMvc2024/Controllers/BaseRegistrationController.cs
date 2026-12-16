@@ -185,22 +185,26 @@ namespace OdysseyMvc2024.Controllers
         }
 
         /// <summary>
-        /// Determines the appropriate CSS file to use based on the current page URL.
+        /// Determines the appropriate CSS file to use based on the current request host.
         /// </summary>
         /// <remarks>
-        /// This method checks the page link in the <see cref="Url"/> property to determine which
-        /// CSS file to apply. Ensure that the <see cref="Url"/> property is not null and provides a valid page link
-        /// for this method to function correctly.
+        /// This method checks <see cref="HttpRequest.Host"/> to determine which CSS file to apply. For local testing,
+        /// start the project and browse to <c>http://novasouth.localhost:5106</c>; the Kestrel profile listens on port 5106.
+        /// If the operating system does not resolve the host automatically, map <c>novasouth.localhost</c> to 127.0.0.1
+        /// in the Windows hosts file.
         /// </remarks>
         /// <returns>
-        /// A string representing the relative path to the CSS file. Returns "~/Content/NovaSouth.css"  if the page URL
-        /// contains "novasouth" (case-insensitive); otherwise, returns "~/Content/NovaNorth.css".
+        /// A string representing the relative path to the CSS file. Returns "~/css/NovaSouth.css" if the host
+        /// contains "novasouth" (case-insensitive); otherwise, returns "~/css/NovaNorth.css".
         /// </returns>
-        private string DetermineSiteCssFile() =>
-            !string.IsNullOrEmpty(Url.PageLink()) &&
-            Url.PageLink()!.Contains("novasouth", StringComparison.InvariantCultureIgnoreCase) // Added null-forgiving operator
-                ? Url.Content("~/css/NovaSouth.css")  // from wwwroot
-                : Url.Content("~/css/NovaNorth.css"); // from wwwroot, TODO: (Rob, 05/25/2015) Handle the case where Url is null.
+        private string DetermineSiteCssFile()
+        {
+            string hostname = HttpContext.Request.Host.Host;
+
+            return hostname.Contains("novasouth", StringComparison.InvariantCultureIgnoreCase)
+                ? Url.Content("~/css/NovaSouth.css")  // from wwwroot directory
+                : Url.Content("~/css/NovaNorth.css"); // from wwwroot directory
+        }
 
         /// <summary>
         /// Determines the site name based on the current HTTP request's host.

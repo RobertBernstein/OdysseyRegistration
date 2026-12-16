@@ -58,6 +58,19 @@ Base class for all registration controllers providing:
 - Common ViewData population via `SetBaseViewData()`
 - Registration type enumeration and state checking
 
+`DetermineSiteCssFile()` selects the stylesheet from `HttpContext.Request.Host.Host`, not from the URL path. A host containing `novasouth` (case-insensitive) uses `~/css/NovaSouth.css`; every other host, including `localhost`, uses `~/css/NovaNorth.css`.
+
+To test the NoVA South stylesheet locally:
+1. Start the **OdysseyMvc2024** launch profile.
+2. Open `http://novasouth.localhost:5106` for the HTTP Kestrel endpoint or use the profile's configured HTTPS endpoint with `novasouth.localhost` as the hostname.
+3. Verify the page loads `NovaSouth.css` in the browser's Network panel.
+
+Modern browsers and Windows often resolve `*.localhost` to the loopback address automatically. If `novasouth.localhost` does not resolve, run Notepad as Administrator and add this entry to `C:\Windows\System32\drivers\etc\hosts`:
+
+```text
+127.0.0.1   novasouth.localhost
+```
+
 #### Registration Controllers
 - `TournamentRegistrationController`: 10-page team registration workflow
 - `JudgesRegistrationController`: 3-page judge volunteer workflow

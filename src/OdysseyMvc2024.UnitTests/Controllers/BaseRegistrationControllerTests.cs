@@ -8,6 +8,7 @@ using Microsoft.AspNetCore.Routing;
 using Moq;
 using OdysseyMvc2024.Controllers;
 using OdysseyMvc2024.Models;
+using OdysseyMvc2024.ViewData;
 
 namespace OdysseyMvc2024.UnitTests.Controllers;
 
@@ -186,7 +187,27 @@ public sealed class BaseRegistrationControllerTests
         isDown.Should().BeFalse();
     }
 
-    private static TestableBaseRegistrationController CreateController(IOdysseyRepository repository, RegistrationType registrationType)
+    [Theory]
+    [InlineData("www.novasouth.org", "~/css/NovaSouth.css")]
+    [InlineData("NOVASOUTH.LOCALHOST", "~/css/NovaSouth.css")]
+    [InlineData("www.novanorth.org", "~/css/NovaNorth.css")]
+    [InlineData("localhost", "~/css/NovaNorth.css")]
+    public void SetBaseViewData_WhenHostIsProvided_SelectsHostCssFile(string host, string expectedCssFile)
+    {
+        // Arrange
+        var config = CreateDefaultConfig();
+        var repository = CreateRepository(config);
+        using var controller = CreateController(repository.Object, RegistrationType.Tournament, host);
+        var viewData = new BaseViewData();
+
+        // Act
+        controller.SetBaseViewDataForTest(viewData);
+
+        // Assert
+        viewData.PathToSiteCssFile.Should().Be(expectedCssFile);
+    }
+
+    private static TestableBaseRegistrationController CreateController(IOdysseyRepository repository, RegistrationType registrationType, string host = "www.novanorth.org")
     {
         var controller = new TestableBaseRegistrationController(repository)
         {
@@ -197,7 +218,7 @@ public sealed class BaseRegistrationControllerTests
         };
 
         var httpContext = new DefaultHttpContext();
-        httpContext.Request.Host = new HostString("www.novanorth.org");
+        httpContext.Request.Host = new HostString(host);
 
         var actionContext = new ActionContext(httpContext, new RouteData(), new ControllerActionDescriptor());
         controller.ControllerContext = new ControllerContext(actionContext);
@@ -239,5 +260,9 @@ public sealed class BaseRegistrationControllerTests
     private sealed class TestableBaseRegistrationController(IOdysseyRepository repository)
         : BaseRegistrationController(repository)
     {
+        public void SetBaseViewDataForTest(BaseViewData viewData)
+        {
+            SetBaseViewData(viewData);
+        }
     }
 }

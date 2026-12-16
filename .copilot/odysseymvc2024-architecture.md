@@ -231,14 +231,19 @@ The `CurrentRegistrationType` property is set by each derived controller:
 - `BuildMessage(from, subject, body, to, bcc, cc)` — Constructs `MailMessage` with HTML body; returns `null` on invalid email
 - `SendMessage(BaseViewData, MailMessage)` — Sends email via SMTP using Config["WebmasterEmail"] and Config["WebmasterEmailPassword"]
 - `GetFriendlyRegistrationName()` — Maps RegistrationType enum to display strings
-- `GetPathToSiteCssFile()` — Returns `~/css/NovaNorth.css` or `~/css/NovaSouth.css` based on `RegionName`
+- `DetermineSiteCssFile()` — Returns `~/css/NovaNorth.css` or `~/css/NovaSouth.css` based on `HttpContext.Request.Host.Host`
 - `BadEmail()` — Shared action for invalid email addresses
 
 #### CSS Path (Multi-Region)
+The request host selects the stylesheet. Hosts containing `novasouth` case-insensitively use `~/css/NovaSouth.css`; all other hosts, including `localhost`, use `~/css/NovaNorth.css`.
+
 ```csharp
-// Unlike OdysseyMvc4 which used ~/Content/, this uses ~/css/
-return "~/css/NovaNorth.css";  // or NovaSouth.css based on RegionName
+return hostname.Contains("novasouth", StringComparison.InvariantCultureIgnoreCase)
+    ? Url.Content("~/css/NovaSouth.css")
+    : Url.Content("~/css/NovaNorth.css");
 ```
+
+For local NoVA South testing, start the **OdysseyMvc2024** launch profile and browse to `http://novasouth.localhost:5106`. If the host does not resolve automatically, add `127.0.0.1 novasouth.localhost` to `C:\Windows\System32\drivers\etc\hosts`.
 
 #### T-Shirt Size Choices
 ```csharp
