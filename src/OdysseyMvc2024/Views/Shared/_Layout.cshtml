@@ -4,6 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
     <title>@ViewBag.Title</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script>
         if (!window.jQuery) {
@@ -32,22 +35,24 @@
     @*@Scripts.Render("~/bundles/jquery")*@
     @await RenderSectionAsync("scripts", required: false)
     <div class="page">
+        <div id="siteTopBar" aria-hidden="true"></div>
         <div id="header">
-            <div id="title">
-                <h1>
-                    @Model.SiteName: @Model.Config["RegionName"] Odyssey of the Mind
-                </h1>
+            <a id="headerImageLink" href="@Model.Config["HomePage"]" aria-label="NoVA North home">
+                <img id="headerImage" src="https://www.novanorth.org/wp/wp-content/uploads/2012/09/header.png" alt="NoVA North" width="960" height="198" />
+            </a>
+            <div id="title" aria-hidden="true">
+                <p class="header_title">@Model.Config["RegionName"]</p>
+                <p class="header_desc">Odyssey of the Mind Region @Model.Config["RegionNumber"]</p>
             </div>
             <div id="logindisplay">
                 @*@Html.RenderPartial("LogOnUserControl");*@
             </div>
-            <br />
-            <div id="menucontainer">
-                <ul id="menu">
-                    <li><a href="@Model.Config["HomePage"]">Home</a></li>
-                    @*<li>@Html.ActionLink("Administration", "Index", "Administration")</li>*@
-                </ul>
-            </div>
+        </div>
+        <div id="menucontainer">
+            <ul id="menu">
+                <li class="selected"><a href="@Model.Config["HomePage"]">Home</a></li>
+                @*<li>@Html.ActionLink("Administration", "Index", "Administration")</li>*@
+            </ul>
         </div>
         <div id="main">
             @RenderBody()

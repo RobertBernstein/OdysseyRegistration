@@ -1,4 +1,4 @@
-﻿/* http://www.yourhtmlsource.com/stylesheets/csslayout.html */
+/* http://www.yourhtmlsource.com/stylesheets/csslayout.html */
 div#column1 {
     float: left;
     width: 200px;
@@ -417,4 +417,234 @@ p.mail_us {
 
 .dropdown {
     width: 30em;
+}
+
+/* Modernized NoVA North look-and-feel for OdysseyMvc2024 */
+body {
+    background-color: #afb6c0;
+    font-family: "Lato", "Segoe UI", Verdana, Helvetica, Sans-Serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #4a474b;
+}
+
+a:link,
+a:visited {
+    color: #783d98;
+}
+
+a:hover,
+a:active {
+    color: #9538c5;
+    text-decoration: none;
+}
+
+.page {
+    width: 1170px;
+    max-width: 100%;
+    margin: 0 auto 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    background-color: #fff;
+    z-index: 3;
+}
+
+#siteTopBar {
+    height: 54px;
+    background: #4c315a;
+}
+
+#header {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    max-height: 198px;
+    background: #fff center center / cover no-repeat;
+}
+
+#headerImageLink {
+    display: block;
+    line-height: 0;
+    position: relative;
+    z-index: 1;
+}
+
+#headerImage {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+div#title {
+    position: absolute;
+    top: 64%;
+    left: 50%;
+    transform: translate(-50%, -40%);
+    width: 100%;
+    text-align: center;
+    z-index: 2;
+    pointer-events: none;
+}
+
+div#title .header_title {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.15;
+    color: #000;
+}
+
+div#title .header_desc {
+    margin: 4px 0 0;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #000;
+}
+
+#menucontainer {
+    margin: 0;
+    padding: 0;
+    background: #2f2733;
+    width: 100%;
+}
+
+ul#menu {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    display: block;
+    width: 100%;
+    min-height: 50px;
+    background: #2f2733;
+}
+
+ul#menu li {
+    display: inline-block;
+    margin: 0;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    list-style: none;
+    vertical-align: top;
+}
+
+ul#menu li a,
+ul#menu li a:link,
+ul#menu li a:visited {
+    display: block;
+    min-height: 50px;
+    box-sizing: border-box;
+    padding: 15px 20px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    background: transparent;
+    color: #fff !important;
+    border: 0;
+}
+
+ul#menu li.selected a,
+ul#menu li a:hover,
+ul#menu li a:active {
+    background: #0b0a0b;
+    color: #fff !important;
+    text-decoration: none;
+}
+
+#main {
+    padding: 30px 15px;
+    background-color: #fff;
+    margin: 0;
+}
+
+fieldset {
+    border: 1px solid #ddd;
+}
+
+input[type="text"],
+input[type="password"],
+textarea,
+select {
+    border: 1px solid #ccc;
+    border-radius: 0;
+}
+
+table {
+    border: 1px solid #e8eef4;
+}
+
+table th {
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+}
+
+.ui-dialog .ui-dialog-titlebar {
+    background: #4c315a;
+    border-color: #4c315a;
+    color: #fff;
+}
+
+.ui-dialog .ui-dialog-titlebar .ui-dialog-title,
+.ui-dialog .ui-dialog-titlebar .ui-button,
+.ui-dialog .ui-dialog-titlebar .ui-button .ui-icon {
+    color: #fff;
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .page {
+        width: 970px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .page {
+        width: 750px;
+    }
+
+    ul#menu li a {
+        min-height: 40px;
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    div#title .header_title {
+        font-size: 26px;
+    }
+
+    div#title .header_desc {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 767px) {
+    .page {
+        width: 100%;
+    }
+
+    #siteTopBar {
+        height: 0;
+    }
+
+    #header {
+        max-height: 198px;
+    }
+
+    #main {
+        padding: 30px 15px;
+    }
+
+    ul#menu li a {
+        min-height: 40px;
+        padding: 7px 15px;
+        font-size: 16px;
+    }
+
+    div#title .header_title {
+        font-size: 20px;
+    }
+
+    div#title .header_desc {
+        font-size: 14px;
+    }
 }
