@@ -305,58 +305,7 @@ namespace OdysseyMvc2024.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("ProblemID"));
 
-                    b.Property<string>("CostLimit")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Divisions")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Notes")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PCAddress")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PCCity")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PCEmail1")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PCEmail2")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PCFaxNumber")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PCFirstName")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PCHomePhone")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PCLastName")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PCMobilePhone")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PCPostalCode")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PCStateOrProvince")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("PCWorkPhone")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("ProblemCaptainID")
-                        .HasColumnType("nvarchar(max)");
-
                     b.Property<string>("ProblemCategory")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("ProblemDescription")
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("ProblemName")

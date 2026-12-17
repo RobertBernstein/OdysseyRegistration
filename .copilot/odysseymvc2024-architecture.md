@@ -576,12 +576,9 @@ Complete team registration record:
 - **Linked**: JudgeID, VolunteerID
 - **Audit**: TimeRegistrationStarted, TimeRegistered, UserAgent
 
-### 7.5 Problem (18 properties)
+### 7.5 Problem (3 properties)
 Odyssey of the Mind challenges/problems:
-- **Identity**: ProblemID (PK), ProblemCategory, ProblemName, ProblemDescription
-- **Details**: Divisions, CostLimit
-- **Problem Captain**: ProblemCaptainID, PCFirstName/LastName/Address/City/StateOrProvince/PostalCode/WorkPhone/HomePhone/MobilePhone/FaxNumber/PCEmail1/PCEmail2
-- **Notes**: Notes
+- **Identity**: ProblemID (PK), ProblemCategory, ProblemName
 
 **Special Problem IDs:**
 - `0` = Not Specified

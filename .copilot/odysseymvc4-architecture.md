@@ -334,10 +334,7 @@ All entity classes are **auto-generated** from `OdysseyModel.tt` (T4 template ag
 - `TimeRegistrationStarted`, `TimeRegistered`, `TimeAssignedToTeam`, `UserAgent`
 
 **Problem** — Odyssey of the Mind problem/challenge definitions
-- `ProblemID` (int, PK), `ProblemCategory`, `ProblemName`, `ProblemDescription`
-- `Divisions`, `CostLimit`
-- Problem Captain: `ProblemCaptainID`, `PCFirstName`, `PCLastName`, `PCAddress`, `PCCity`, `PCStateOrProvince`, `PCPostalCode`, `PCWorkPhone`, `PCHomePhone`, `PCMobilePhone`, `PCFaxNumber`, `PCEmail1`, `PCEmail2`
-- `Notes`
+- `ProblemID` (int, PK), `ProblemCategory`, `ProblemName`
 
 **School** — School directory
 - `ID` (int, PK), `Name`, `Address`, `City`, `State`, `PostalCode`, `Phone`

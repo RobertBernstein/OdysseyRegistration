@@ -369,28 +369,11 @@ CREATE TABLE [dbo].[Problem](
 	[ProblemID] [int] NOT NULL,
 	[ProblemCategory] [nvarchar](30) NULL,
 	[ProblemName] [nvarchar](50) NULL,
-	[ProblemDescription] [nvarchar](max) NULL,
-	[Divisions] [nvarchar](50) NULL,
-	[CostLimit] [nvarchar](50) NULL,
-	[ProblemCaptainID] [nvarchar](50) NULL,
-	[PCFirstName] [nvarchar](50) NULL,
-	[PCLastName] [nvarchar](50) NULL,
-	[PCAddress] [nvarchar](255) NULL,
-	[PCCity] [nvarchar](50) NULL,
-	[PCStateOrProvince] [nvarchar](20) NULL,
-	[PCPostalCode] [nvarchar](20) NULL,
-	[PCWorkPhone] [nvarchar](30) NULL,
-	[PCHomePhone] [nvarchar](30) NULL,
-	[PCMobilePhone] [nvarchar](30) NULL,
-	[PCFaxNumber] [nvarchar](30) NULL,
-	[PCEmail1] [nvarchar](50) NULL,
-	[PCEmail2] [nvarchar](50) NULL,
-	[Notes] [nvarchar](max) NULL,
  CONSTRAINT [PK_problem] PRIMARY KEY CLUSTERED 
 (
 	[ProblemID] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
-) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+) ON [PRIMARY]
 GO
 /****** Object:  Table [dbo].[Schools]    Script Date: 12/2/2023 8:02:32 PM ******/
 SET ANSI_NULLS ON
@@ -1096,14 +1079,14 @@ GO
 SET IDENTITY_INSERT [dbo].[Judges] OFF
 GO
 
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (0, NULL, N'I Don''t Know', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL)
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (1, N'Vehicle', N'P1:OMER''s Shopping Service', N'', N'I, II, III, & IV', N'$145 USD', N'1', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (2, N'Technical', N'P2:Haywire Hijinx', N'', N'I, II, & III', N'$145 USD', N'2', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (3, N'Classics', N'P3:Classics... Wonders of the Ancient World Awaken', N'', N'I, II, III & IV', N'$125 USD', N'3', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (4, N'Structure', N'P4:Copycat Structure', N'', N'I, II, III & IV', N'$145 USD', N'4', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (5, N'Drama', N'P5:The Musician', N'', N'I, II, III, & IV', N'$125 USD', N'5', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (6, N'Primary', N'Teamwork Effect', N'', N'Grades K-2', N'$125 USD', N'6', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (7, NULL, N'Spontaneous', N'No synopsis. – The team is presented with a problem they have never seen before, to be solved on-the-spot.  The problem may be verbal, hands-on, or a combination.', N'All', N'N/A', N'7', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (0, NULL, N'I Don''t Know')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (1, N'Vehicle', N'P1:OMER''s Shopping Service')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (2, N'Technical', N'P2:Haywire Hijinx')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (3, N'Classics', N'P3:Classics... Wonders of the Ancient World Awaken')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (4, N'Structure', N'P4:Copycat Structure')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (5, N'Drama', N'P5:The Musician')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (6, N'Primary', N'Teamwork Effect')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (7, NULL, N'Spontaneous')
 GO
 SET IDENTITY_INSERT [dbo].[Schools] ON 
 

@@ -226,7 +226,7 @@ Verifies that model class shapes match what the database and controllers expect.
 - Nullable properties (`ProblemID`, `SchoolID`, `Spontaneous`, `Paid`, `JudgeID`, `VolunteerID`, timestamps) default to null
 
 #### Problem Model (1 test)
-- Core properties: `ProblemID`, `ProblemCategory`, `ProblemName`, `Divisions`, `CostLimit`
+- Core properties: `ProblemID`, `ProblemCategory`, `ProblemName`
 
 #### Event Model (2 tests)
 - All properties including financial fields (`EventCost`, `LateEventCost`)

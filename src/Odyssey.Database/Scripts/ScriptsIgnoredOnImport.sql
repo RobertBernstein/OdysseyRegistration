@@ -1,4 +1,4 @@
-﻿
+
 USE [master]
 GO
 
@@ -1823,28 +1823,28 @@ GO
 SET IDENTITY_INSERT [dbo].[Judges] OFF
 GO
 
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (0, NULL, N'I Don''t Know', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL)
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (0, NULL, N'I Don''t Know')
 GO
 
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (1, N'Vehicle', N'P1: Longshot Solution', N'', N'I, II, III, & IV', N'$145 USD', N'1', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (1, N'Vehicle', N'P1: Longshot Solution')
 GO
 
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (2, N'Technical', N'P2: Net Working', N'', N'I, II, & III', N'$145 USD', N'2', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (2, N'Technical', N'P2: Net Working')
 GO
 
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (3, N'Classics', N'P3: The Effective Detective', N'', N'I, II, III & IV', N'$125 USD', N'3', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (3, N'Classics', N'P3: The Effective Detective')
 GO
 
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (4, N'Structure', N'P4: Balsa Limbo', N'', N'I, II, III & IV', N'$145 USD', N'4', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (4, N'Structure', N'P4: Balsa Limbo')
 GO
 
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (5, N'Drama', N'P5: Gibberish or Not', N'', N'I, II, III, & IV', N'$125 USD', N'5', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (5, N'Drama', N'P5: Gibberish or Not')
 GO
 
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (6, N'Primary', N'The Fashion Bug', N'', N'Grades K-2', N'$125 USD', N'6', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (6, N'Primary', N'The Fashion Bug')
 GO
 
-INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName], [ProblemDescription], [Divisions], [CostLimit], [ProblemCaptainID], [PCFirstName], [PCLastName], [PCAddress], [PCCity], [PCStateOrProvince], [PCPostalCode], [PCWorkPhone], [PCHomePhone], [PCMobilePhone], [PCFaxNumber], [PCEmail1], [PCEmail2], [Notes]) VALUES (7, NULL, N'Spontaneous', N'No synopsis. – The team is presented with a problem they have never seen before, to be solved on-the-spot.  The problem may be verbal, hands-on, or a combination.', N'All', N'N/A', N'7', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'', N'')
+INSERT [dbo].[Problem] ([ProblemID], [ProblemCategory], [ProblemName]) VALUES (7, NULL, N'Spontaneous')
 GO
 
 SET IDENTITY_INSERT [dbo].[Schools] ON
